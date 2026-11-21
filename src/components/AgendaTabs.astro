@@ -53,14 +53,23 @@ const days = t.programme.days.map((d) => {
         <div class="agenda-list">
           {
             d.items.map((item) => (
-              <div class="agenda-item">
-                <span class="agenda-item-time">{item.time}</span>
-                <span class="agenda-item-title">{item.title}</span>
-                <span class="agenda-tag">{item.tag}</span>
-              </div>
+              <>
+                {'noteBefore' in item && <p class="agenda-note">{item.noteBefore}</p>}
+                {'section' in item && <h3 class="agenda-section">{item.section}</h3>}
+                <div class="agenda-item">
+                  <span class="agenda-item-time">{item.time}</span>
+                  <div class="agenda-item-title">
+                    <strong>{item.title}</strong>
+                    {'speakers' in item && <span class="agenda-item-detail">{item.speakers}</span>}
+                    {'chair' in item && <span class="agenda-item-detail">{item.chair}</span>}
+                  </div>
+                  <span class="agenda-tag">{item.tag}</span>
+                </div>
+              </>
             ))
           }
         </div>
+        {'note' in d && <p class="agenda-note">{d.note}</p>}
       </div>
     ))
   }

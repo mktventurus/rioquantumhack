@@ -569,8 +569,9 @@ a {
 }
 
 .agenda-item {
-  display: flex;
-  align-items: center;
+  display: grid;
+  grid-template-columns: 105px minmax(0, 1fr) auto;
+  align-items: start;
   gap: 20px;
   padding: 16px 4px;
   border-top: 1px solid var(--border);
@@ -583,20 +584,23 @@ a {
 }
 
 .agenda-item-time {
-  flex-shrink: 0;
-  width: 44px;
   font-family: var(--font-mono);
   font-size: 12px;
   color: var(--accent);
 }
 
 .agenda-item-title {
-  flex: 1;
   font-size: 15px;
 }
 
+.agenda-item-detail {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+}
+
 .agenda-tag {
-  flex-shrink: 0;
+  justify-self: start;
   font-family: var(--font-mono);
   font-size: 10px;
   letter-spacing: 0.05em;
@@ -606,24 +610,16 @@ a {
   padding: 4px 10px;
 }
 
-.programme-note {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-family: var(--font-mono);
+.agenda-note {
   font-size: 14px;
   color: var(--muted);
-  margin-top: 28px;
-  padding-top: 28px;
+  margin: 0;
+  padding: 16px 4px;
   border-top: 1px dashed var(--border);
 }
 
-.programme-note-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent);
-  flex-shrink: 0;
+.agenda-section {
+  margin: 12px 4px;
 }
 
 /* ── Participation / CTA band ───────────────────────────────────── */
@@ -908,8 +904,12 @@ a {
   }
 
   .agenda-item {
-    flex-wrap: wrap;
+    grid-template-columns: 85px minmax(0, 1fr);
     gap: 8px 12px;
+  }
+
+  .agenda-tag {
+    grid-column: 2;
   }
 
   .partners-grid {
