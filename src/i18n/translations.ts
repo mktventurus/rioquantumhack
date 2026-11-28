@@ -22,7 +22,7 @@ export const translations = {
       titleAccent: 'Food Security',
       titleAfter: ' & Environmental Protection',
       subtitle:
-        'A regional hackathon bringing together experts and innovators to explore how quantum computing can solve critical real-world challenges — part of a global initiative led by the Open Quantum Institute (OQI).',
+        'A regional hackathon and workshop bringing together experts and innovators to explore how quantum computing can solve critical real-world challenges — part of a global initiative led by the Open Quantum Institute (OQI).',
       dates: 'Nov 30 – Dec 2, 2026',
       location: 'CBPF, Rio de Janeiro, Brazil',
       ctaPrimary: 'Join the event',
@@ -82,21 +82,21 @@ export const translations = {
           dayLabel: 'Workshop and Hackathon',
           note: 'The hackathon continues alongside the workshop throughout the day.',
           items: [
-            { time: '09:00–09:30', title: 'Welcome coffee and workshop introduction', tag: 'WORKSHOP' },
+            { time: '08:50–09:15', title: 'Welcome coffee and workshop introduction', tag: 'WORKSHOP' },
             {
-              time: '09:30–10:15',
+              time: '09:15–10:15',
               title: 'Brazil’s quantum ecosystem panel',
               tag: 'WORKSHOP',
               speakers: 'Carla Osthoff (LNCC), Daniel de Haro Moraes (Venturus), Newton Frateschi (UNICAMP / Hub de Campinas), Felipe Fanchini (UNESP / HIAE)',
               chair: 'Chair: Pierre Duquesne (Resonance)',
             },
             {
-              time: '10:15–10:30',
-              title: 'Flash talk: RIPAISC’s challenges and collaborative projects',
+              time: '10:15–10:45',
+              title: 'Flash talks: The quantum ecosystem and its challenges',
               tag: 'WORKSHOP',
-              speakers: 'Alejandro Fernandez (RIPAISC)',
+              speakers: 'Alejandro Fernandez (RIPAISC), Gustavo Arruda (CEO, QuaTI)',
             },
-            { time: '10:30–11:45', title: 'Workshop participants meet the hackathon teams', tag: 'HACKATHON + WORKSHOP' },
+            { time: '10:45–12:00', title: 'Workshop participants meet the hackathon teams', tag: 'HACKATHON + WORKSHOP' },
             { time: '12:00–13:00', title: 'Lunch', tag: 'SOCIAL' },
             { time: '13:00–13:15', title: 'Afternoon introduction', tag: 'WORKSHOP' },
             {
@@ -115,6 +115,7 @@ export const translations = {
             { time: '15:00–15:30', title: 'Coffee break', tag: 'SOCIAL' },
             { time: '15:30–17:00', title: 'Small-group ideation on challenges, potential quantum approaches and partnerships', tag: 'WORKSHOP' },
             { time: '17:00–17:30', title: 'Hackathon participants visit the workshop groups', tag: 'HACKATHON + WORKSHOP' },
+            { time: '18:30', title: 'Cocktail reception on the Swissnex rooftop (by invitation only)', tag: 'SOCIAL' },
           ],
         },
         {
@@ -123,12 +124,12 @@ export const translations = {
           date: '2026-12-02',
           dayLabel: 'Workshop and Closing Ceremony',
           items: [
-            { time: '09:00–09:25', title: 'Welcome coffee and introduction', tag: 'WORKSHOP' },
+            { time: '08:50–09:15', title: 'Welcome coffee and introduction', tag: 'WORKSHOP' },
             {
-              time: '09:25–10:30',
+              time: '09:15–10:30',
               title: 'Flash talks on quantum computing applications',
               tag: 'WORKSHOP',
-              speakers: 'Vinicius Luz Oliveira (CBPF / OQI), Guilherme Penello Temporão (PUC-Rio / Stone), Matthias Steiner (Bradesco / Kunumi), Roberto Sarthour (Exxon / CBPF), Gustavo Arruda (CEO, QuaTI)',
+              speakers: 'Vinicius Luz Oliveira (CBPF / OQI), Guilherme Penello Temporão (PUC-Rio / Stone), Matthias Steiner (Bradesco / Kunumi), Roberto Sarthour (Exxon / CBPF)',
             },
             {
               time: '10:30–11:15',
@@ -216,7 +217,7 @@ export const translations = {
       titleAccent: 'Segurança Alimentar',
       titleAfter: ' e Proteção Ambiental',
       subtitle:
-        'Um hackathon regional que reúne especialistas e inovadores para explorar como a computação quântica pode resolver desafios reais críticos — parte de uma iniciativa global liderada pelo Open Quantum Institute (OQI).',
+        'Um hackathon e workshop regional que reúne especialistas e inovadores para explorar como a computação quântica pode resolver desafios reais críticos — parte de uma iniciativa global liderada pelo Open Quantum Institute (OQI).',
       dates: '30 nov – 02 dez, 2026',
       location: 'CBPF, Rio de Janeiro, Brasil',
       ctaPrimary: 'Participe do evento',
@@ -276,21 +277,21 @@ export const translations = {
           dayLabel: 'Workshop e Hackathon',
           note: 'O hackathon continua em paralelo ao workshop durante todo o dia.',
           items: [
-            { time: '09:00–09:30', title: 'Café de boas-vindas e apresentação do workshop', tag: 'WORKSHOP' },
+            { time: '08:50–09:15', title: 'Café de boas-vindas e apresentação do workshop', tag: 'WORKSHOP' },
             {
-              time: '09:30–10:15',
+              time: '09:15–10:15',
               title: 'Painel sobre o ecossistema quântico brasileiro',
               tag: 'WORKSHOP',
               speakers: 'Carla Osthoff (LNCC), Daniel de Haro Moraes (Venturus), Newton Frateschi (UNICAMP / Hub de Campinas), Felipe Fanchini (UNESP / HIAE)',
               chair: 'Moderação: Pierre Duquesne (Resonance)',
             },
             {
-              time: '10:15–10:30',
-              title: 'Palestra-relâmpago: Desafios e projetos colaborativos da RIPAISC',
+              time: '10:15–10:45',
+              title: 'Palestras-relâmpago: Ecossistema quântico e seus desafios',
               tag: 'WORKSHOP',
-              speakers: 'Alejandro Fernandez (RIPAISC)',
+              speakers: 'Alejandro Fernandez (RIPAISC), Gustavo Arruda (CEO, QuaTI)',
             },
-            { time: '10:30–11:45', title: 'Participantes do workshop se encontram com as equipes do hackathon', tag: 'HACKATHON + WORKSHOP' },
+            { time: '10:45–12:00', title: 'Participantes do workshop se encontram com as equipes do hackathon', tag: 'HACKATHON + WORKSHOP' },
             { time: '12:00–13:00', title: 'Almoço', tag: 'SOCIAL' },
             { time: '13:00–13:15', title: 'Apresentação da programação da tarde', tag: 'WORKSHOP' },
             {
@@ -309,6 +310,7 @@ export const translations = {
             { time: '15:00–15:30', title: 'Intervalo para café', tag: 'SOCIAL' },
             { time: '15:30–17:00', title: 'Geração de ideias em pequenos grupos sobre desafios, possíveis abordagens quânticas e parcerias', tag: 'WORKSHOP' },
             { time: '17:00–17:30', title: 'Participantes do hackathon visitam os grupos do workshop', tag: 'HACKATHON + WORKSHOP' },
+            { time: '18:30', title: 'Coquetel no rooftop da Swissnex (exclusivo para convidados)', tag: 'SOCIAL' },
           ],
         },
         {
@@ -317,12 +319,12 @@ export const translations = {
           date: '2026-12-02',
           dayLabel: 'Workshop e Cerimônia de Encerramento',
           items: [
-            { time: '09:00–09:25', title: 'Café de boas-vindas e introdução', tag: 'WORKSHOP' },
+            { time: '08:50–09:15', title: 'Café de boas-vindas e introdução', tag: 'WORKSHOP' },
             {
-              time: '09:25–10:30',
+              time: '09:15–10:30',
               title: 'Palestras-relâmpago sobre aplicações da computação quântica',
               tag: 'WORKSHOP',
-              speakers: 'Vinicius Luz Oliveira (CBPF / OQI), Guilherme Penello Temporão (PUC-Rio / Stone), Matthias Steiner (Bradesco / Kunumi), Roberto Sarthour (Exxon / CBPF), Gustavo Arruda (CEO, QuaTI)',
+              speakers: 'Vinicius Luz Oliveira (CBPF / OQI), Guilherme Penello Temporão (PUC-Rio / Stone), Matthias Steiner (Bradesco / Kunumi), Roberto Sarthour (Exxon / CBPF)',
             },
             {
               time: '10:30–11:15',
